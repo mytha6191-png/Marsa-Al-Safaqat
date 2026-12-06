@@ -1,23 +1,23 @@
-# Marsa Deals - Marsa Al-Safaqat
-Your investment opportunity starts here.
+# مرسى الصفقات - مرسى الصفقات 
+فرصتك الاستثمارية تبدأ من هنا
 
-A smart investment platform that connects business owners with investors using AI to direct capital to promising opportunities.
+منصة استثمار ذكية تربط أصحاب الأعمال بالمستثمرين باستخدام الذكاء الاصطناعي لتوجيه رأس المال نحو الفرص الواعدة.
 
-## Idea
-A digital platform that connects investors with struggling projects and businesses looking for funding in Yemen.
+## الفكرة
+منصة رقمية تربط المستثمرين بالمشاريع المتعثرة والأعمال التي تبحث عن تمويل في اليمن.
 
-## Features
-1. Organized platform to browse businesses and investment opportunities
-2. AI recommendations to match investor with best opportunity
-3. Direct communication and negotiation inside the platform
-4. Rating system to build trust
+## المميزات
+1. منصة منظمة لتصفح الأعمال والفرص الاستثمارية
+2. توصيات بالذكاء الاصطناعي لمطابقة المستثمر مع أفضل فرصة
+3. تواصل وتفاوض مباشر داخل المنصة
+4. نظام تقييم لبناء الثقة
 
-## Team
-- Aqdar Saeed Al-Zaidi
-- Rawan Abdullah Baali
-- Raniah Abdullah Baali
-- Suaad Saleh Al-Qumishi
-- Ohoud Yaslam Al-Dhahimi
+## الفريق
+- أقدار سعيد الزيدي
+- روان عبدالله باعلي
+- رانيه عبدالله باعلي
+- سعاد صالح القماشي
+- عهود يسلم الذهيمي
 
-## Shiraa Hackathon - EMC Company
+## هاكاثون شراع - شركة EMC
 27/11/2026
